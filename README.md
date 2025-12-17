@@ -8,7 +8,9 @@ O objetivo do projeto é demonstrar uma arquitetura básica, organizada e funcio
 🧱 Tecnologias Utilizadas
 
 Delphi
+
 TMS Aurelius (ORM)
+
 TMS XData Server (API REST)
 Firebird SQL
 Git (versionamento)
