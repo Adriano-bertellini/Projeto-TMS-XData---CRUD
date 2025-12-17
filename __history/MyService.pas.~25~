@@ -1,0 +1,27 @@
+unit MyService;
+
+interface
+
+uses XData.Service.Common, System.Generics.Collections, Pessoa.Entity, Endereco.Entity,
+     Pedidos;
+
+type
+
+   [ServiceContract]
+   IMyService = interface(IInvokable)
+      ['{CBEB202F-9C48-4253-B769-46E99280554A}']
+      function FiltrarPedidos(cliente: string = '';
+                              produto: integer = 0;
+                              id: Integer = 0;
+                              DtInicio: TDate = 0;
+                              DtFim:TDate = 0;
+                              Itens: TList<TItens>): TList<TPedido>;
+   end;
+
+implementation
+
+initialization
+
+RegisterServiceType(TypeInfo(IMyService));
+
+end.

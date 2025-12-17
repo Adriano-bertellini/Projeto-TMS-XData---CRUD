@@ -1,0 +1,16 @@
+object FireDacFirebird3Connection: TFireDacFirebird3Connection
+  OldCreateOrder = True
+  Height = 198
+  Width = 282
+  object Connection: TFDConnection
+    Left = 63
+    Top = 7
+  end
+  object AureliusConnection1: TAureliusConnection
+    AdapterName = 'FireDac'
+    AdaptedConnection = Connection
+    SQLDialect = 'Firebird3'
+    Left = 63
+    Top = 63
+  end
+end

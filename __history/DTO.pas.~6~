@@ -1,0 +1,17 @@
+unit DTO;
+
+interface
+
+type 
+   TPedidoTDO = class
+   private
+      { private declarations }
+      
+   public
+      { public declarations }
+   
+   end;
+
+implementation
+
+end.

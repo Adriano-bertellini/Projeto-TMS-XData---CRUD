@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/12/03 10:34:05.000.916,=C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Server.pas</Transaction>
+    <Transaction>2025/12/03 10:34:06.000.172,=C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\ConnectionModule.pas</Transaction>
+    <Transaction>2025/12/03 10:34:06.000.315,=C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\MainForm.pas</Transaction>
+    <Transaction>2025/12/03 10:35:21.000.326,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\ConnectionModule.pas=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\ConnectionModule.pas</Transaction>
+    <Transaction>2025/12/03 10:35:21.000.326,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\ConnectionModule.dfm=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\ConnectionModule.dfm</Transaction>
+    <Transaction>2025/12/03 10:35:24.000.234,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\Server.pas=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Server.pas</Transaction>
+    <Transaction>2025/12/03 10:35:27.000.180,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\MainForm.dfm=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\MainForm.dfm</Transaction>
+    <Transaction>2025/12/03 10:35:27.000.180,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\MainForm.pas=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\MainForm.pas</Transaction>
+    <Transaction>2025/12/03 10:35:29.000.768,C:\Users\Rafae\Documents\Embarcadero\Studio\Projects\VCL_XData_Server.dproj=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\VCL_XData_Server.dproj</Transaction>
+    <Transaction>2025/12/04 09:00:05.000.813,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Fabricantes.Entity.pas</Transaction>
+    <Transaction>2025/12/04 09:00:05.000.879,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Produtos.Entity.pas</Transaction>
+    <Transaction>2025/12/04 09:00:05.000.847,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Pessoa.Entity.pas</Transaction>
+    <Transaction>2025/12/04 09:00:05.000.772,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Endereco.Entity.pas</Transaction>
+    <Transaction>2025/12/04 10:52:30.000.882,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\ServicesOperacoes.pas</Transaction>
+    <Transaction>2025/12/04 11:02:15.000.793,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\MyService.pas</Transaction>
+    <Transaction>2025/12/05 16:10:26.000.630,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Unit1.pas</Transaction>
+    <Transaction>2025/12/05 16:10:31.000.150,C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Unit1.pas=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Pedidos.pas</Transaction>
+    <Transaction>2025/12/10 17:28:36.000.276,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Unit1.pas</Transaction>
+    <Transaction>2025/12/10 17:28:42.000.475,C:\Trabalho\#apoio\delphi\ProjetoXDataServer\DTO.pas=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Unit1.pas</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="Server.pas"/>
+    <File Path="ConnectionModule.pas"/>
+    <File Path="ConnectionModule.dfm"/>
+    <File Path="MainForm.pas"/>
+    <File Path="MainForm.dfm"/>
+    <File Path="Endereco.Entity.pas"/>
+    <File Path="Fabricantes.Entity.pas"/>
+    <File Path="Pessoa.Entity.pas"/>
+    <File Path="Produtos.Entity.pas"/>
+    <File Path="ServicesOperacoes.pas"/>
+    <File Path="MyService.pas"/>
+    <File Path="Pedidos.pas"/>
+    <File Path="DTO.pas"/>
+  </ProjectSortOrder>
+</BorlandProject>

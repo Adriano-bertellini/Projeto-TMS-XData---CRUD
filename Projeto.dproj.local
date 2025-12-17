@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/10/29 11:46:42.000.558,=C:\Users\Adriano Bertellini\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/11 16:58:54.000.035,=C:\Users\Adriano Bertellini\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/11 16:59:03.000.269,C:\Users\Adriano Bertellini\Documents\Embarcadero\Studio\Projects\Unit1.dfm=E:\Projeto_Rac\Unit1.dfm</Transaction>
+    <Transaction>2025/11/11 16:59:03.000.269,C:\Users\Adriano Bertellini\Documents\Embarcadero\Studio\Projects\Unit1.pas=E:\Projeto_Rac\Unit1.pas</Transaction>
+    <Transaction>2025/11/11 16:59:16.000.322,C:\Users\Adriano Bertellini\Documents\Embarcadero\Studio\Projects\Project1.dproj=E:\Projeto_Rac\Projeto.dproj</Transaction>
+    <Transaction>2025/11/11 17:05:28.000.065,E:\Projeto_Rac\Unit1.pas=E:\Projeto\Unit1.pas</Transaction>
+    <Transaction>2025/11/11 17:05:28.000.065,E:\Projeto_Rac\Unit1.dfm=E:\Projeto\Unit1.dfm</Transaction>
+    <Transaction>2025/11/11 17:05:38.000.841,E:\Projeto_Rac\Projeto.dproj=E:\Projeto\Projeto.dproj</Transaction>
+    <Transaction>2025/11/12 07:26:28.000.909,=E:\Projeto\Unit1.pas</Transaction>
+    <Transaction>2025/11/12 07:26:58.000.375,=E:\Projeto\uModel.pas</Transaction>
+    <Transaction>2025/11/12 07:26:58.000.364,=E:\Projeto\uFuncoes.pas</Transaction>
+    <Transaction>2025/11/24 10:11:48.000.853,=C:\Trabalho\#apoio\delphi\Projeto\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 10:12:00.000.543,C:\Trabalho\#apoio\delphi\Projeto\Unit1.pas=C:\Trabalho\#apoio\delphi\Projeto\Pessoa.Entity.pas</Transaction>
+    <Transaction>2025/11/24 10:14:05.000.093,=C:\Trabalho\#apoio\delphi\Projeto\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 10:14:14.000.241,C:\Trabalho\#apoio\delphi\Projeto\Unit1.pas=C:\Trabalho\#apoio\delphi\Projeto\Endereco.Entity.pas</Transaction>
+    <Transaction>2025/11/24 10:14:34.000.874,C:\Trabalho\#apoio\delphi\Projeto\uModel.pas=</Transaction>
+    <Transaction>2025/11/25 09:39:27.000.743,=C:\Trabalho\#apoio\delphi\Projeto\Produtos.Entity.pas</Transaction>
+    <Transaction>2025/11/25 09:39:27.000.709,=C:\Trabalho\#apoio\delphi\Projeto\Fabricantes.Entity.pas</Transaction>
+    <Transaction>2025/11/25 09:39:27.000.769,=C:\Trabalho\#apoio\delphi\Projeto\TipoProduto.Entity.pas</Transaction>
+    <Transaction>2025/11/28 09:22:08.000.902,C:\Trabalho\#apoio\delphi\Projeto\TipoProduto.Entity.pas=</Transaction>
+    <Transaction>2025/12/02 11:42:16.000.347,=C:\Trabalho\#apoio\delphi\Projeto\MyService.pas</Transaction>
+    <Transaction>2025/12/02 11:42:16.000.537,=C:\Trabalho\#apoio\delphi\Projeto\MyServiceImplementation.pas</Transaction>
+    <Transaction>2025/12/03 10:38:17.000.814,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Fabricantes.Entity.pas</Transaction>
+    <Transaction>2025/12/03 10:38:17.000.789,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Endereco.Entity.pas</Transaction>
+    <Transaction>2025/12/03 10:38:17.000.840,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Pessoa.Entity.pas</Transaction>
+    <Transaction>2025/12/03 10:38:17.000.865,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Produtos.Entity.pas</Transaction>
+    <Transaction>2025/12/03 10:38:33.000.777,C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Projeto.dproj=C:\Trabalho\#apoio\delphi\Projeto\Projeto.dproj</Transaction>
+    <Transaction>2025/12/03 11:06:03.000.374,=C:\Trabalho\#apoio\bd\firebird\fbclient.dll</Transaction>
+    <Transaction>2025/12/03 11:06:10.000.149,C:\Trabalho\#apoio\bd\firebird\fbclient.dll=</Transaction>
+    <Transaction>2025/12/03 15:07:58.000.090,C:\Trabalho\#apoio\delphi\Projeto\uFuncoes.pas=</Transaction>
+    <Transaction>2025/12/03 15:08:05.000.996,C:\Trabalho\#apoio\delphi\Projeto\uFormMain.pas=</Transaction>
+    <Transaction>2025/12/03 15:08:09.000.504,C:\Trabalho\#apoio\delphi\Projeto\MyService.pas=</Transaction>
+    <Transaction>2025/12/03 15:08:42.000.864,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\uFormMain.pas</Transaction>
+    <Transaction>2025/12/03 15:08:42.000.900,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\uFuncoes.pas</Transaction>
+    <Transaction>2025/12/03 15:11:37.000.017,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\MyService.pas</Transaction>
+    <Transaction>2025/12/04 11:10:37.000.077,C:\Trabalho\#apoio\delphi\ProjetoXDataServer\uFuncoes.pas=</Transaction>
+    <Transaction>2025/12/08 09:09:04.000.247,=C:\Trabalho\#apoio\delphi\ProjetoXDataServer\Pedidos.pas</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="Endereco.Entity.pas"/>
+    <File Path="Fabricantes.Entity.pas"/>
+    <File Path="Produtos.Entity.pas"/>
+    <File Path="uFormMain.pas"/>
+    <File Path="uFormMain.dfm"/>
+    <File Path="Pessoa.Entity.pas"/>
+    <File Path="MyService.pas"/>
+    <File Path="Pedidos.pas"/>
+  </ProjectSortOrder>
+</BorlandProject>

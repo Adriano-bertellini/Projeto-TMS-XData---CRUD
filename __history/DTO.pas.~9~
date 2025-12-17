@@ -1,0 +1,40 @@
+unit DTO;
+
+interface
+
+type
+   TPedidoTDO = class
+   private
+    Fid: integer;
+    Fcliente: string;
+    FdtInicio: Tdate;
+    FdtFim: Tdate;
+    Fproduto: integer;
+   public
+      property id: integer read Fid write Fid;
+      property cliente: string read Fcliente write Fcliente;
+      property dtInicio: Tdate read FdtInicio write FdtInicio;
+      property dtFim: Tdate read FdtFim write FdtFim;
+      property produto: integer read Fproduto write Fproduto;
+   end;
+
+   TPedidoDuplicarDTO = class
+   private
+    Fid: integer;
+    Fcliente: string;
+    FdtInicio: Tdate;
+    FdtFim: Tdate;
+    Fproduto: integer;
+   public
+      property id: integer read Fid write Fid;
+      property cliente: string read Fcliente write Fcliente;
+      property dtInicio: Tdate read FdtInicio write FdtInicio;
+      property dtFim: Tdate read FdtFim write FdtFim;
+      property produto: integer read Fproduto write Fproduto;
+   end;
+
+
+
+implementation
+
+end.

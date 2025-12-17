@@ -1,0 +1,15 @@
+interface
+uses
+   System.SysUtils,
+   System.Classes,
+   System.Generics.Collections,
+   Core.Entities.Operacoes,
+   Vcl.Menus;
+type
+   TDTO = class;
+   private
+
+   public
+      property id: integer read Fid write Fid;
+
+end.
